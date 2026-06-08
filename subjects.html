@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Subjects</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+padding:40px;
+}
+
+h1{
+text-align:center;
+margin-bottom:25px;
+}
+
+.search{
+display:flex;
+justify-content:center;
+margin-bottom:40px;
+}
+
+.search input{
+width:500px;
+max-width:90%;
+padding:15px;
+border:none;
+border-radius:15px;
+font-size:16px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:#10172b;
+padding:35px;
+border-radius:20px;
+text-align:center;
+font-size:22px;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+border:1px solid rgba(255,255,255,.05);
+
+text-decoration:none;
+color:white;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card:hover{
+transform:translateY(-5px);
+background:#182341;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>📚 Choose a Subject</h1>
+
+<div class="search">
+<input type="text" id="search" placeholder="Search Subject...">
+</div>
+
+<div class="grid">
+
+<a class="card" href="https://drive.google.com/drive/folders/1hexmz0J-6d457iST9ns7RAM7BpE4T8tg" target="_blank">CN</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/10k1gV-st06p9QaGGZ71WXl1v9pK_lqZf" target="_blank">OS</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/1mmM1GtY-DFC0RZoYX9-oZcs2-Ow8vQs9" target="_blank">DBMS</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/1TTdm0py52l7l2FLVYV7YAHTishtSdK4H" target="_blank">DSA</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/1TA84X3SQOKXs3Unt7S5raMSJeXV0WH82" target="_blank">DAA</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/138pMjOARQPaA2bAAy9qUHZEUpNauXznW" target="_blank">OOPS</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/1mT7M5oD_CzxGZxeRvLkx5oXFCjQd5Ukl" target="_blank">Data Science</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/1Nydgc1v5s6c7hmCDkM5ZB1nw5UHS53Hx" target="_blank">Computer Architecture</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/1rHJsU-dmT0pRBYSXqoqi0kD4iZGCm8B9" target="_blank">Computation</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/12rGVFSE590yhrM-e_A_pjox45vzFjd4W" target="_blank">Chemistry</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/1whV8p3SweUDXIkOacXRUG05LOwljTn7z" target="_blank">Probability</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/1_Hqlj50g_AR0srcpYQ98MZbWLYzW0gg8" target="_blank">Linear Algebra</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/1UkC6JIPSx_0tjxpGnXDmxTfbPgmsOCub" target="_blank">Global Warming</a>
+
+<a class="card" href="https://drive.google.com/drive/folders/13D4uX-Uc4mhrhmcFZyVqcqqUK0sHnvVV" target="_blank">Spanish</a>
+
+</div>
+
+<script>
+
+const search=document.getElementById("search");
+
+search.addEventListener("keyup",()=>{
+
+const value=search.value.toLowerCase();
+
+document.querySelectorAll(".card").forEach(card=>{
+
+card.style.display=
+card.textContent.toLowerCase().includes(value)
+? "block"
+: "none";
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

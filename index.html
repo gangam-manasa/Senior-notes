@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Senior Notes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e1b4b,#7e22ce);
+    color:white;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    text-align:center;
+}
+
+h1{
+    font-size:4.5rem;
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.highlight{
+    background:linear-gradient(90deg,#ff6ec7,#ffb347);
+    background-clip:text;
+    -webkit-background-clip:text;
+    color:transparent;
+    -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+    max-width:850px;
+    margin:0 auto;
+    font-size:1.1rem;
+    color:#e5e7eb;
+    line-height:1.8;
+}
+
+.card{
+    margin-top:30px;
+    padding:28px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.card h3{
+    color:#ffb347;
+    margin-bottom:12px;
+    font-size:1.6rem;
+}
+
+.card p{
+    color:#f3f4f6;
+    line-height:1.8;
+}
+
+.features{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.feature{
+    background:rgba(255,255,255,0.08);
+    padding:16px;
+    border-radius:15px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.feature:hover{
+    transform:translateY(-4px);
+}
+
+.quote{
+    margin-top:25px;
+    font-size:1rem;
+    font-style:italic;
+    color:#d1d5db;
+}
+
+.name{
+    margin-top:20px;
+    font-family:'Dancing Script',cursive;
+    font-size:3rem;
+    color:#ff9acb;
+}
+
+.creator{
+    margin-top:5px;
+    color:#d1d5db;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:16px 42px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:700;
+    font-size:17px;
+    background:linear-gradient(90deg,#ff5ea8,#7d5fff);
+    color:white;
+    box-shadow:0 0 25px rgba(255,94,168,.4);
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px) scale(1.03);
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:2.8rem;
+    }
+
+    .subtitle{
+        font-size:0.95rem;
+    }
+
+    .name{
+        font-size:2.3rem;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>SENIOR <span class="highlight">NOTES</span></h1>
+
+    <p class="subtitle">
+        Welcome to Senior Notes — your organized study companion.
+        Access quality study materials, important resources and personally prepared handwritten notes designed to make learning simpler and exam preparation more effective.
+    </p>
+
+    <div class="card">
+
+        <h3>📝 Handwritten Notes Available</h3>
+
+        <p>
+            Personally prepared handwritten notes by Gangam Manasa,
+            created to simplify concepts, improve understanding,
+            and support effective revision.
+        </p>
+
+        <div class="features">
+
+            <div class="feature">📄 Well Organized Notes</div>
+
+            <div class="feature">🎯 Exam Focused Resources</div>
+
+            <div class="feature">📱 Access Anywhere</div>
+
+            <div class="feature">🔍 Quick Navigation</div>
+
+        </div>
+
+    </div>
+
+    <p class="quote">
+        "Success is the result of consistent effort, curiosity and determination."
+    </p>
+
+    <div class="name">Gangam Manasa</div>
+
+    <p class="creator">
+        Created & Curated By
+    </p>
+
+    <a href="subjects.html" class="btn">
+        EXPLORE NOTES →
+    </a>
+
+</div>
+
+</body>
+</html>
